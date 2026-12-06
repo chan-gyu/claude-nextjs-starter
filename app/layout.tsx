@@ -35,6 +35,8 @@ export const metadata: Metadata = {
   },
 };
 
+// viewport 메타데이터는 CSS 변수를 쓸 수 없어 색상을 직접 지정한다.
+// globals.css의 --background 값을 바꾸면 여기도 함께 맞춘다.
 export const viewport: Viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "white" },

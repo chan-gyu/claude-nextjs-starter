@@ -1,4 +1,11 @@
-import { Layers, Moon, Palette, Rocket, ShieldCheck, Smartphone } from "lucide-react";
+import {
+  Layers,
+  Moon,
+  Palette,
+  Rocket,
+  ShieldCheck,
+  Smartphone,
+} from "lucide-react";
 import Link from "next/link";
 
 import { Container } from "@/components/layout/container";
@@ -62,12 +69,14 @@ export default function HomePage() {
             <Link href="/about" className={cn(buttonVariants({ size: "lg" }))}>
               시작하기
             </Link>
-            <Link
+            <a
               href={siteConfig.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
               className={cn(buttonVariants({ variant: "outline", size: "lg" }))}
             >
               GitHub
-            </Link>
+            </a>
           </div>
         </Container>
       </section>

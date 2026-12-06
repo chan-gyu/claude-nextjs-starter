@@ -1,12 +1,20 @@
 "use client";
 
+import { useEffect } from "react";
+
 // 루트 레이아웃 오류용 폴백: 자체 html/body가 필요하며 전역 스타일이 적용되지 않는다.
 export default function GlobalError({
+  error,
   retry,
 }: {
   error: unknown;
   retry: () => void;
 }) {
+  useEffect(() => {
+    // 운영 환경에서는 여기서 에러 리포팅 서비스로 전송한다.
+    console.error(error);
+  }, [error]);
+
   return (
     <html lang="ko">
       <body

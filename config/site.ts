@@ -10,7 +10,7 @@ export const siteConfig = {
     "Next.js, TypeScript, Tailwind CSS, shadcn/ui로 만든 모던 웹 스타터킷",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   links: {
-    github: "https://github.com",
+    github: "https://github.com/chan-gyu/claude-nextjs-starter",
   },
   mainNav: [
     { title: "홈", href: "/" },

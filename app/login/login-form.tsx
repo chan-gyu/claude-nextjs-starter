@@ -16,7 +16,11 @@ import { Input } from "@/components/ui/input";
 
 // 입력값 검증 스키마 (zod)
 const loginSchema = z.object({
-  email: z.string().min(1, "이메일을 입력해 주세요.").email("올바른 이메일 형식이 아닙니다."),
+  // 빈 값과 형식 오류의 안내 문구를 구분한다.
+  email: z.email({
+    error: (issue) =>
+      issue.input === "" ? "이메일을 입력해 주세요." : "올바른 이메일 형식이 아닙니다.",
+  }),
   password: z.string().min(8, "비밀번호는 8자 이상이어야 합니다."),
 });
 
